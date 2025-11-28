@@ -3,7 +3,7 @@
 This project scrapes YouTube comments using Python and detects whether the comments are cyberbullying or not using text classification techniques.
 
 ## 📌 Contents
-- `notebooks/cyberbullying_webscraping.ipynb` – Main Colab notebook
+- `webscrap_proj.ipynb` – Main Colab notebook
 
 ## 🧰 Tools Used
 - Google Colab
@@ -14,7 +14,7 @@ This project scrapes YouTube comments using Python and detects whether the comme
 
 ## 🚀 Summary
 This notebook:
-1. Scrapes YouTube comments
+1. Reads the CSV file containg scraped comments
 2. Cleans & preprocesses the text
 3. Trains a model (e.g., Logistic Regression / Naive Bayes)
 4. Predicts bullying vs non-bullying
